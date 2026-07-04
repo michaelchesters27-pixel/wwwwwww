@@ -1,0 +1,34 @@
+EVE STRUCTURE DEPLOY CHECKLIST
+
+1. SUPABASE
+   Open the SAME Supabase project used by EVE Bias and EVE Zones.
+   Run this SQL:
+
+   supabase/eve-structure-schema.sql
+
+2. GITHUB
+   Create a new GitHub repo for EVE Structure.
+   Upload all files from this project.
+
+3. NETLIFY
+   Add new site from GitHub.
+   Build command: npm run build
+   Publish directory: public
+
+4. NETLIFY ENVIRONMENT VARIABLES
+   Add these variables:
+
+   SUPABASE_URL
+   SUPABASE_SERVICE_ROLE_KEY
+   TWELVEDATA_API_KEY
+   EVE_ADMIN_PASSWORD
+
+5. REDEPLOY
+   After variables are added, redeploy the EVE Structure site.
+
+6. TEST
+   Open EVE Structure.
+   Set admin password in the dashboard.
+   Press Scan Now once.
+
+This scanner calls Twelve Data directly and is scheduled at 01, 06, 11, 16... so it is staggered away from EVE Bias.

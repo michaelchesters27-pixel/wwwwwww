@@ -1,0 +1,24 @@
+GITHUB UPLOAD STEPS
+
+1. Go to github.com
+2. Create a new repository called:
+
+   eve-structure-machine
+
+3. Upload all files/folders from this project.
+
+4. Go to Netlify.
+5. Add new site from GitHub.
+6. Select the eve-structure-machine repository.
+7. Use:
+
+   Build command: npm run build
+   Publish directory: public
+
+8. Add environment variables:
+
+   SUPABASE_URL
+   SUPABASE_SERVICE_ROLE_KEY
+   EVE_ADMIN_PASSWORD
+
+9. Deploy.

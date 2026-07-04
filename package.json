@@ -1,0 +1,20 @@
+{
+  "name": "eve-structure-machine",
+  "version": "1.1.0",
+  "private": true,
+  "description": "EVE Structure Pulse Engine - CHoCH, BOS and structure bias scanner using Netlify Functions, Twelve Data and Supabase.",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static frontend build complete'"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@netlify/functions": "^3.1.10",
+    "@supabase/supabase-js": "^2.45.4"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.1"
+  }
+}
